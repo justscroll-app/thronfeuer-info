@@ -1,0 +1,20 @@
+@font-face { font-family: Cinzel; src: url(Cinzel.ttf); font-weight: 400 900; font-display: swap; }
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #1a100d; color: #eadfce; font: 18px/1.6 Georgia, "Times New Roman", serif; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; gap: 14px; padding-top: 20px; padding-bottom: 20px; }
+header a { display: flex; align-items: center; gap: 14px; color: #f0c75e; text-decoration: none; font: 700 24px Cinzel, Georgia, serif; }
+header img { width: 48px; height: 48px; border-radius: 11px; display: block; }
+main { border-top: 1px solid #5a3a22; padding-top: 12px; padding-bottom: 32px; }
+h1, h2 { font-family: Cinzel, Georgia, serif; color: #f0c75e; line-height: 1.25; }
+h1 { font-size: 30px; overflow-wrap: break-word; hyphens: auto; }
+h2 { font-size: 21px; margin-top: 36px; }
+a { color: #ffb566; }
+li { margin: 4px 0; }
+address { font-style: normal; }
+.hero { width: 176px; height: 176px; border-radius: 38px; display: block; margin: 28px auto 0; }
+.center { text-align: center; }
+.hint { border-left: 3px solid #f0c75e; padding-left: 14px; }
+footer { border-top: 1px solid #5a3a22; padding-top: 16px; padding-bottom: 40px; font-size: 16px; }
+footer a { display: inline-block; padding: 6px 18px 6px 0; }
